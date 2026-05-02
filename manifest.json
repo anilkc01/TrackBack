@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Insta Track Back Premium",
+  "version": "2.0",
+  "description": "Track who doesn't follow you back on Instagram.",
+  "permissions": [
+    "cookies",
+    "tabs",
+    "scripting",
+    "storage",
+    "identity"
+  ],
+  "host_permissions": [
+    "https://*.instagram.com/*",
+    "https://*.tiktok.com/*",
+    "https://raw.githubusercontent.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "images/instagram.png"
+  }
+}
